@@ -14,25 +14,35 @@
 
 Official SDKs, provider plugins, MCP servers, and workflow integrations for [Malibu](https://malibu.tech), an OpenAI- and Anthropic-compatible inference router serving 52+ uncensored and frontier models from `https://api.malibu.tech/v1` with hardware-attested Intel TDX and NVIDIA Confidential Compute TEEs, non-expiring credits, and 1M free tokens/day.
 
-## Wave 1 Integrations
+## Integrations
 
 ### Packages &amp; Plugins
 
-| Integration | Package / Format | Install | Docs &amp; Key Link |
+| Integration | Repository | Install | Docs &amp; Key Link |
 |---|---|---|---|
 | **Vercel AI SDK** | [`malibu-integrations/ai-sdk-provider`](https://github.com/malibu-integrations/ai-sdk-provider) | `npm install @malibu-ai/ai-sdk-provider` | [Get API Key](https://malibu.tech/console/keys/?ref=ghaisdk) |
 | **n8n Community Node** | [`malibu-integrations/n8n-nodes-malibu`](https://github.com/malibu-integrations/n8n-nodes-malibu) | `n8n-nodes-malibu` | [Get API Key](https://malibu.tech/console/keys/?ref=ghn8n) |
 | **MCP Server** | [`malibu-integrations/mcp-server`](https://github.com/malibu-integrations/mcp-server) | `npx -y @malibu-ai/mcp-server` | [Get API Key](https://malibu.tech/console/keys/?ref=ghmcp) |
 | **Open WebUI Pipe** | [`malibu-integrations/open-webui-malibu`](https://github.com/malibu-integrations/open-webui-malibu) | Import `malibu_pipe.py` | [Get API Key](https://malibu.tech/console/keys/?ref=ghopenwebui) |
+| **LangChain (Python)** | [`malibu-integrations/langchain-malibu`](https://github.com/malibu-integrations/langchain-malibu) | `pip install langchain-malibu` | [Get API Key](https://malibu.tech/console/keys/?ref=ghlangchain) |
+| **Dify Model Provider** | [`malibu-integrations/dify-plugin-malibu`](https://github.com/malibu-integrations/dify-plugin-malibu) | Install from GitHub in Dify | [Get API Key](https://malibu.tech/console/keys/?ref=ghdify) |
+| **ElizaOS Plugin** | [`malibu-integrations/elizaos-plugin-malibu`](https://github.com/malibu-integrations/elizaos-plugin-malibu) | `npm install @malibu-ai/plugin-elizaos` | [Get API Key](https://malibu.tech/console/keys/?ref=ghelizaos) |
+| **Obsidian Plugin** | [`malibu-integrations/obsidian-malibu`](https://github.com/malibu-integrations/obsidian-malibu) | Obsidian Community Plugin | [Get API Key](https://malibu.tech/console/keys/?ref=ghobsidian) |
+| **Raycast Extension** | [`malibu-integrations/raycast-malibu`](https://github.com/malibu-integrations/raycast-malibu) | Import Extension in Raycast | [Get API Key](https://malibu.tech/console/keys/?ref=ghraycast) |
 
-### Upstream Provider Integrations
+### Upstream Provider PRs
 
-| Client | Fork / Branch | API Key Link |
+| Client | Upstream PR / Fork | API Key Link |
 |---|---|---|
-| **LiteLLM** (`BerriAI/litellm`) | [`malibu-integrations/litellm`](https://github.com/malibu-integrations/litellm) | [Get API Key](https://malibu.tech/console/keys/?ref=ghlitellm) |
-| **SillyTavern** (`SillyTavern/SillyTavern`) | [`malibu-integrations/SillyTavern`](https://github.com/malibu-integrations/SillyTavern) | [Get API Key](https://malibu.tech/console/keys/?ref=ghsillytavern) |
-| **Cline** (`cline/cline`) | [`malibu-integrations/cline`](https://github.com/malibu-integrations/cline) | [Get API Key](https://malibu.tech/console/keys/?ref=ghcline) |
-| **Roo Code** (`RooCodeInc/Roo-Code`) | [`malibu-integrations/Roo-Code`](https://github.com/malibu-integrations/Roo-Code) | [Get API Key](https://malibu.tech/console/keys/?ref=ghroocode) |
+| **LiteLLM** (`BerriAI/litellm`) | [#57444](https://github.com/BerriAI/litellm/pull/57444) | [Get API Key](https://malibu.tech/console/keys/?ref=ghlitellm) |
+| **SillyTavern** (`SillyTavern/SillyTavern`) | [#6319](https://github.com/SillyTavern/SillyTavern/pull/6319) | [Get API Key](https://malibu.tech/console/keys/?ref=ghsillytavern) |
+| **Cline** (`cline/cline`) | [#16044](https://github.com/cline/cline/pull/16044) | [Get API Key](https://malibu.tech/console/keys/?ref=ghcline) |
+| **models.dev / OpenCode / Kilo Code** (`anomalyco/models.dev`) | [#15987](https://github.com/anomalyco/models.dev/pull/15987) | [Get API Key](https://malibu.tech/console/keys/?ref=ghopencode) |
+| **Continue.dev** (`continuedev/continue`) | [#13553](https://github.com/continuedev/continue/pull/13553) | [Get API Key](https://malibu.tech/console/keys/?ref=ghcontinue) |
+| **LibreChat** (`LibreChat-AI/LibreChat`) | [#19911](https://github.com/LibreChat-AI/LibreChat/pull/19911) | [Get API Key](https://malibu.tech/console/keys/?ref=ghlibrechat) |
+| **CodeCompanion.nvim** (`olimorris/codecompanion.nvim`) | [#3559](https://github.com/olimorris/codecompanion.nvim/pull/3559) | [Get API Key](https://malibu.tech/console/keys/?ref=ghcodecompanion) |
+| **Avante.nvim** (`avante-corp/avante.nvim`) | [#3481](https://github.com/avante-corp/avante.nvim/pull/3481) | [Get API Key](https://malibu.tech/console/keys/?ref=ghavante) |
+| **Roo Code** (`RooCodeInc/Roo-Code`, archived) | [`malibu-integrations/Roo-Code`](https://github.com/malibu-integrations/Roo-Code/tree/feat/add-malibu-provider) | [Get API Key](https://malibu.tech/console/keys/?ref=ghroocode) |
 
 ## Quick Configuration
 
