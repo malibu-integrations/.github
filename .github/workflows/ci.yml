@@ -1,0 +1,27 @@
+name: Validate Profile
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required files and references
+        run: |
+          test -s profile/README.md
+          grep -q "https://raw.githubusercontent.com/MalibuAI/.github/main/assets/malibu-sunset-official.png" profile/README.md
+          grep -q "https://api.malibu.tech/v1" profile/README.md
+          grep -q "ref=ghn8n" profile/README.md
+          grep -q "ref=ghaisdk" profile/README.md
+          grep -q "ref=ghmcp" profile/README.md
+          grep -q "ref=ghopenwebui" profile/README.md
+          grep -q "ref=ghlitellm" profile/README.md
+          grep -q "ref=ghsillytavern" profile/README.md
+          grep -q "ref=ghcline" profile/README.md
+          grep -q "ref=ghroocode" profile/README.md
+          ! grep -qi "Wholesale Pass" profile/README.md
